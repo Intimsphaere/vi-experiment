@@ -1,6 +1,6 @@
 # vi-experiment
 
-**Nackte Tatsachen** ist ein experimentelles Windows-x64-Plugin für GTA VI 1.0.2.1 mit VISE. Es ergänzt ein Mod-Menü, Schnellmarkierungen, eine Wegpunktfahrt, einen Beenden-Dialog und experimentellen Co-op.
+**Nackte Tatsachen** ist ein experimentelles Windows-x64-Plugin für VISE. Es ergänzt ein Mod-Menü, Schnellmarkierungen, eine Wegpunktfahrt, einen Beenden-Dialog und experimentellen Co-op.
 
 ## Installation
 
